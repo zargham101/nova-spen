@@ -80,7 +80,7 @@ export default function Home() {
               </svg>
               <div>
                 <h4 style={{ fontSize: '1rem', fontWeight: 700, marginBottom: '0.25rem', color: '#fff' }}>Cannot connect to database</h4>
-                <p style={{ fontSize: '0.85rem', color: '#9ca3af' }}>Make sure your Vercel Postgres database is configured in <code style={{ background: 'rgba(0,0,0,0.3)', padding: '0.1rem 0.3rem', borderRadius: 4, fontFamily: 'monospace', color: '#ef4444' }}>.env.local</code></p>
+                <p style={{ fontSize: '0.85rem', color: '#9ca3af' }}>Make sure your <code style={{ background: 'rgba(0,0,0,0.3)', padding: '0.1rem 0.3rem', borderRadius: 4, fontFamily: 'monospace', color: '#ef4444' }}>POSTGRES_URL</code> environment variable is set in Vercel project settings and the database is reachable.</p>
               </div>
             </div>
             <button onClick={() => { loadExpenses(selectedCategory); loadSummary(); }} style={{ padding: '0.6rem 1.2rem', background: 'rgba(239,68,68,0.15)', border: '1px solid rgba(239,68,68,0.3)', borderRadius: 12, color: '#fff', fontWeight: 600, fontSize: '0.85rem', cursor: 'pointer', whiteSpace: 'nowrap' }}>
